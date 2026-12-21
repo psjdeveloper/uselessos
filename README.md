@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🖥️ UselessOS
 
-## Getting Started
+**An operating system that solves problems you never had.**
 
-First, run the development server:
+UselessOS is a fun, browser-based fake operating system inspired by the classic Windows XP experience. It comes with completely unnecessary applications, questionable features, random system errors, and a desktop that exists primarily to waste your time.
+
+Because not everything needs to be productive.
+
+## ✨ Features
+
+- 🧮 **Wrong Calculator** – A calculator that doesn't always believe in mathematics.
+- 🦆 **Duck Assistant** – Your least qualified virtual assistant.
+- 🎲 **There Is No Game** – A game that insists it isn't a game.
+- ✅ **Task Destroyer** – Manage your tasks by making them disappear.
+- 🌐 **Useless Browser** – Search the internet for things you never needed.
+- ⚠️ **Random System Errors** – Unexpected interruptions, because why not?
+- 🖥️ **XP-inspired Taskbar** – A nostalgic desktop experience.
+
+## 🛠️ Tech Stack
+
+- [Next.js](https://nextjs.org/)
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Lucide React](https://lucide.dev/)
+- [Motion](https://motion.dev/)
+- [Sonner](https://sonner.emilkowal.ski/)
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate into the project:
+
+```bash
+cd useless-os
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+src/
+├── app/
+│   ├── calculator/
+│   ├── duck-assistant/
+│   ├── game/
+│   ├── tasks/
+│   ├── browser/
+│   ├── layout.tsx
+│   └── page.tsx
+│
+└── components/
+    ├── apps/
+    │   ├── WrongCalculator.tsx
+    │   ├── DuckAssistant.tsx
+    │   ├── ThereIsNoGame.tsx
+    │   ├── TaskDestroyer.tsx
+    │   └── UselessBrowser.tsx
+    ├── RandomErrors.tsx
+    └── TaskBar.tsx
+```
 
-## Learn More
+## 🎯 Project Philosophy
 
-To learn more about Next.js, take a look at the following resources:
+UselessOS follows one simple philosophy:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+> Why make something useful when you can make something unnecessarily complicated?
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project is built for fun, experimentation, and exploring frontend development.
 
-## Deploy on Vercel
+## 🤝 Contributing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Contributions are welcome!
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Fork the repository.
+2. Create a new branch.
+3. Make your changes.
+4. Submit a Pull Request.
+
+Feel free to suggest new useless applications, ridiculous features, or unexpected system behaviours.
+## 📜 License
+
+This project is licensed under the Apache License 2.0.
+See the [LICENSE](LICENSE) file for details.
+
+---
+
+**Made with curiosity, code, and absolutely no productivity.** 🦆
